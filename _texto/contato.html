@@ -1,0 +1,136 @@
+<!DOCTYPE html><!--mostramos para o navegador que este documento é html-->
+<html lang="pt-br"><!--mostramos ao navegador que a linguagem deste documento é potuguês brasil-->
+    <head><!--Área do cabeçalho para configurações-->
+        <meta charset="UTF-8"/><!--biblioteca com acentuações da lingua portuguesa-->
+        <title>Clínica Veterinária Piculinnus</title><!--Título da página do site-->
+        <link rel="stylesheet" href="../_css/estilo.css"/><!--aqui vamos linkar o arquivo index.html e o arquivo estilo.css-->
+        <link rel="stylesheet" href="../_css/formulario.css"/><!--aqui vamos linkar o arquivo contato.html e o arquivo formulario.css-->
+    </head>
+    <script>  
+        function mudaFoto (foto) {
+            document.getElementById ("passarinho").src=foto;
+        }    
+    </script>
+    <body><!--Aqui é o corpo da página do site, tudo o que é digitado aqui aparece na página-->
+        <div id="interface"><!--a 'tag' 'div' divide todas as sessões e todos os blocos do documento-->
+            <header id="cabecalho"><!--representa um grupo de conteúdo introdutório ou conjunto de links de navegação, é um cabeçalho global de páginas-->
+                <img src="../_cabecalho/04-contato.jpg"/><!--imagem de fundo com a fazenda e as vacas-->
+                <img id="logo" src="../_logo/logoLogo.png"/><!--logo e imagem Clínica Veterinária Piculinnus-->
+                <img id="passarinho" src="../_bichos/passarinho.png"/><!--imagem dos três cachorrinhos-->
+                <hgroup><!--com a 'tag' 'hgroup' colocamos a imagem num grupo separado-->
+                    <nav id="menu"><!--Tag utilizada para criar menus ou áreas de navegação, onde temos listas de links usando <ul> e <li> com elementos de âncoras <a>-->
+                        <h1>Menu Principal</h1>
+                            <ul type="disc">
+                                <li onmouseover="mudaFoto('../_bichos/_imagem/logoMedicinaVeterinaria.png')" onmouseout="mudaFoto('../_bichos/passarinho.png')"><a href="index.html">Home</a></li><!--Quando coloco o mouse sobre o Botão de Menu aparece a imagem Medicina Veterinária e quando tiro o mouse aparece a imagem dos três cachorrinhos-->
+
+                                <li onmouseover="mudaFoto('../_bichos/_imagem/logoMedicinaVeterinaria.png')" onmouseout="mudaFoto('../_bichos/passarinho.png')"><a href="sobre_a_clinica.html">Sobre a Clínica</a></li><!--Quando coloco o mouse sobre o Botão de Menu aparece a imagem Medicina Veterinária e quando tiro o mouse aparece a imagem do gato preto-->
+
+                                <li onmouseover="mudaFoto('../_bichos/_imagem/logoMedicinaVeterinaria.png')" onmouseout="mudaFoto('../_bichos/passarinho.png')"><a href="servicos_prestados.html">Serviços Prestados</a></li><!--Quando coloco o mouse sobre o Botão de Menu aparece a imagem Medicina Veterinária e quando tiro o mouse aparece a imagem do galo-->
+
+                                <li onmouseover="mudaFoto('../_bichos/_imagem/logoMedicinaVeterinaria.png')" onmouseout="mudaFoto('../_bichos/passarinho.png')"><a href="contato.html">Fale Conosco</a></li><!--Quando coloco o mouse sobre o Botão de Menu aparece a imagem Medicina Veterinária e quando tiro o mouse aparece a imagem do passarinho-->
+                            </ul>
+                    </nav>  
+                </hgroup>
+            </header>
+
+                <h2 style="text-align: center">Cadastre-se para melhor atendê-lo!</h2>
+
+            <form method="post" id="fcontato" action="mailto: contato@piculinnus.com"> 
+                <fieldset id="usuario"><legend>Identificação do Tutor</legend>
+                        <p><label for="cNome">Nome:</label><input type="text" name="tNome" id="cNome" size="20" maxlength="30" placeholder="Nome Completo"/></p>
+
+                        <p><label for="cCpf">CPF:</label><input type="number" name="tCpf" id="cCpf" size="20" maxlength="30" placeholder="Identificação Legal"/></p>
+                        
+                        <p><label for="cSenha">Senha:</label><input type="password" name="tSenha" id="cSenha" size="8" maxlength="8" placeholder="8 caracteres"/></p>
+
+                        <p><label for="cMail">Email:</label><input type="email" name="tMail" id="cMail" size="20" maxlength="40"/></p>
+
+                        <!--'onkeyup' essa função é disparada quando a tecla ao digitar é solta, então vamos chamar a função telefone e '(this)' que se refere a este html-->
+
+                        <p><label for="cPhone">Celular:</label><input type="text" onkeyup="formatarTelefone(this)" name="tPhone" 
+                        id="cPhone" maxlength="11"placeholder="( )_____-____"/></p>
+                        
+                </fieldset>
+                
+                <fieldset id="endereco"><legend>Endereço</legend>
+                        <p><label for="cRua">Endereço:</label><input type="text" name="tRua" id="cRua" size="13" maxlength="80" placeholder="Rua, Av, travessa, ..."/></p>
+                        
+                        <p><label for="cCep">CEP:</label><input type="number" name="tCep" id="cCep" maxlength="8"/></p>
+
+                        <p><label for="cComp">Complemento:</label><input type="text" name="tapart" id="capart" size="13" maxlength="80" placeholder="número apart, Bloco, ..."/></p>
+
+                        <p><label for="cCid">Cidade:</label>
+                            <input type="text" name="tCid" id="cCid" maxlength="40" size="20" placeholder="Sua Cidade" list="cidades"/></p>
+                                <datalist id="cidades">
+                                    <option value="São Paulo"></option>
+                                    <option value="Guarulhos"></option>
+                                    <option value="São Bernardo do Campo"></option>
+                                    <option value="Mauá"></option>
+                                </datalist>
+                </fieldset>
+
+                <fieldset id="usuario"><legend>Identificação do Animal</legend>
+                        <p><label for="cNameAni">Nome do Animal:</label><input type="text" name="tNameAni" id="cNameAni" size="20" maxlength="30" placeholder="Nome do Animal"/></p>
+
+                        <p><label for="cEspecie">Espécie:</label><input type="text" name="tEspecie" id="cEspecie" size="20" maxlength="30" placeholder="Cão, Gato, Ave, Macaco"/></p>
+                        
+                        <p><label for="cRaca">Raça:</label><input type="texto" name="tRaca" id="cRaca" size="20" maxlength="80" placeholder="Registro Detalhado"/></p>
+
+                        <p><label for="cIdade">Idade:</label><input type="texto" name="tIdade" id="cIdade" size="2" maxlength="2"/></p>
+
+                        <p><label for="cMicIdent">Microship:</label><input type="number" name="tMicIdent" id="cMicIdent" size="15" maxlength="15" placeholder="Nº Identf Animal"/></p>
+
+                        <fieldset id="sexo"><legend>Sexo:</legend>
+                            <input type="radio" name="tSexo" id="cMacho" checked/><label for="cMacho">Macho</label></br>
+
+                            <input type="radio" name="tSexo" id="cFemea"/><label for="cFemea">Femea</label>
+                        </fieldset>
+                </fieldset>
+
+                <fieldset id="adocao"><legend>Adoção</legend>
+	                <fieldset id="adotar"><legend>Você gostaria de adotar um Pet?</legend>
+	                    <input type="radio" name="tSim" id="cSim" checked/><label for="cSim">Sim:</label></br>
+                    
+                        <input type="radio" name="tSim" id="cNao"/><label for="cNao">Não:</label></br>
+                    </fieldset>
+
+	                <fieldset id="doar"><legend>Você gostaria de doar algo para um Pet?</legend>
+                        <input type="radio" name="tSimdoar" id="cSimdoar" checked/><label for="cSimdoar">Sim:</label></br>
+                        
+                        <input type="radio" name="tSimdoar" id="cNaodoar"/><label for="cNaodoar">Não:</label></br>
+                     </fieldset>
+                </fieldset>
+
+                <button id="enviar" type="submit" value="Enviar">
+                    <img src="../_bichos/_imagem/botao-enviar.png" alt="Enviar">
+                </button>
+
+                <button id="limpar" type="reset" value="Limpar">
+                    <img src="../_bichos/_imagem/botao-limpar.png" alt="Limpar">
+                </button>
+                
+            </form>
+
+            <h2 style="text-align: center">Venha nos visitar!</h2>
+
+            <iframe id="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10343.29933247591!2d-46.62973159884297!3d-23.571727753985847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce448183a461d1%3A0x9ba94b08ff335bae!2zU8OjbyBQYXVsbywgU1A!5e0!3m2!1spt-BR!2sbr!4v1758803687784!5m2!1spt-BR!2sbr" width="300" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            <footer id="rodape">
+                <img id="imgrodape" src="../_rodape/rodape.png"/><!--imagem do rodapé com endereço-->            
+            </footer>
+        </div>
+
+        <!--O 'script' abaixo foi colhido no canal https://www.youtube.com/watch?v=UM9BJZXvric&t=3s e está em Javascript para formatação do Número de telefone do Cadastro, porque ainda não estudei Javascript para desenvolver esta função!-->
+
+            <script>
+                function formatarTelefone(input) {
+                    /*Remove todos os caracteres que não são numéricos*/
+                    var telefone = input.value.replace(/\D/g, '');
+                    /*Insere os parênteses, espaço e traço nos lugares corretos automaticamente*/
+                    telefone = telefone.replace(/(\d{2})(\d{5})(\d{4})/, '($1)$2-$3');
+                    /*Atualiza o campo de entrada com o telefone formatado*/
+                    input.value = telefone;
+                }
+            </script>
+    </body>
+</html>

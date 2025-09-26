@@ -1,0 +1,138 @@
+@charset "UTF-8";
+@font-face {
+    font-family: 'FonteLogo';
+    src: url("../_fontes/bubblegum-sans-regular.otf");
+}
+/*Vamos formatar o Menu com a tag <nav>*/
+nav#menu ul {/*Tudo que estiver dentro do endereço acima será alterado*/
+    list-style: none;/*Remove os marcadores ou numeração de uma lista*/
+    text-transform: uppercase;/*deixa os itens do Menu com letras maiúsculas*/
+    position: absolute;/*Com 'absolute' o Menu fica livre para ser posicionado em qualquer parte da página*/
+    top: -20px;/*Posição do Menu em relação a parte superior da página*/
+    left: 350px;/*Posição do Menu em relação a parte esquerda da página*/
+}
+nav#menu li {
+    display: inline-block;/*Os itens do Menu que estão na vertical ficarão na horizontal*/
+    background: #dddddd;/*Define as características do plano de fundo de um elemento, cor, imagem, posição,repetição, tamanho e rolagem*/
+    padding: 10px;/*Define o espaço interno de um elemento, controla a distância entre o conteúdo e a sua borda*/
+    margin: 2px;/*define o espaço externo que envolve um elemento, a distância entre um elemento e outro*/
+    transition: 2s;/*transition: 2s; Define o tempo de mudança de cor do elemento de fundo dos Botões do Menu*/
+}
+nav#menu {
+    display: block;/*Começará em uma nova linha, empurrando qualquer elemento anterior para cima dele ocupando todo o espaço horizontal*/
+}
+nav#menu h1 {
+    display: none;/*Ocultamos o Título Menu Principal, pois não é mais importante, somente para mecanismos de busca*/
+}
+nav#menu li:hover {/*Ao passar o mouse por sobre os Botões de Menu estes vão escurecer na cor determinada abaixo*/
+    background-color: #606060;/*Define a cor do plano de fundo do elemento*/
+}
+nav#menu a {/*Mudamos a cor das letras de todos os Botões do Menu para preto*/
+    color: #000000;
+    text-decoration: none;
+}
+nav#menu a:hover {/*Ao passar o mouse por sobre os Botões do Menu as letras ficam brancas e o fundo fica preto, além de cada palavra em cada botão ficar sublinhada*/
+    color: #ffffff;
+    text-decoration: underline;
+}
+/*O nosso Menu esta numa posição 'absoluta' e tudo que está entre as tags <div> e </div> estão numa posição relativa*/
+/*Vamos formatar o container ou a tag <div> da nossa página para facilitar a sua visualização*/
+div#interface {
+    width: 800px;/*o 'width' configura a largura de um objeto*/
+    background-color: #ffffff;/*Define a cor do plano de fundo do elemento*/
+    margin: -20px auto 0px auto;/*Posicionamento acima, esquerda, abaixo e direita. No 'auto' o navegador centraliza a margem direita e esquerda*/
+    box-shadow: 0px 0px 30px gray;/*O deslocamento lateral é zero, o deslocamento vertical é zero e o espalhamento da sombra é de 30pixels com o sombreamento na cor cinza*/
+    padding: 10px 10px 10px 10px;/*controla o espaço entre o conteúdo e sua borda, acima, esquerda, abaixo, direita*/ 
+}
+header#cabecalho img#logo {/*aqui determinamos o posicionamento do logo da Clínica Veterinária Piculinnus*/
+    position: absolute;/*Com o 'absolute' a imagem fica livre para ser posicionada em qualquer parte da página*/
+    left: 290px;/*Posição da imagem em relação a borda esquerda da página*/
+    top: 40px;/*Posição da imagem em relação a borda superior da página*/
+}
+header#cabecalho img#icone {/*aqui determinamos o posicionamento da imagem dos três cachorrinhos*/
+    position: absolute;/*Com o 'absolute' a imagem fica livre para ser posicionada em qualquer parte da página*/
+    left: 890px;/*Posição da imagem em relação a borda esquerda da página*/
+    top: 115px;/*Posição da imagem em relação a borda superior da página*/
+}
+header#cabecalho img#black_cat {/*aqui determinamos o posicionamento da imagem do gato preto*/
+    position: absolute;
+    left: 940px;
+    top: 115px;
+}
+header#cabecalho img#galo {/*aqui determinamos o posicionamento da imagem do galo*/
+    position: absolute;
+    left: 956px;
+    top: 105px
+}
+header#cabecalho img#passarinho {/*aqui determinamos o posicionamento da imagem do passarinho*/
+    position: absolute;
+    left: 953px;
+    top: 102px;
+}
+/*Nesta parte vamos formatar os textos dos arquivos index.html e sobre_a_clinica.html*/
+p {/*Todo o texto que esta envolvido entre parágrafo*/
+    text-align: justify;/*Alinhamento do texto está em Justificado*/
+    text-indent: 50px;/*Temos uma margem de 50 pixels*/
+}
+div#interface h2 {/*Formatação do Título com hierarquia de título h2*/
+    font-family: 'Tittilium Web', sans-serif;/*tipo de Fonte 'Tittilum Web'*/
+}
+body {/*Formatação do Corpo da Página*/
+    font-family: Arial, sans-serif;/*tipo de Fonte Arial, sans-serif*/
+    background-color: #dddddd;/*cor do plano de fundo na cor branca*/
+    color: rgba(0, 0, 0, 1);/*cor das letras preto*/
+}
+/*Formatação do texto do arquivo servicos_prestados*/
+h3#servetpet {/*Formatação do subtítulo 'Nossos Serviços*/
+    text-align: justify;/*alinhamento do subtítulo 'Justificado'*/
+    text-indent: 140px;/*indentação do subtítulo*/
+}
+ul#servicos li {/*Formatação da 'lista' dos serviços prestados*/
+    text-align: justify;/*alinhamento da lista dos serviços prestados*/
+    text-indent: 120px;/*indentação da lista dos serviços prestados*/
+    font-size: 14pt;/*tamanho da fonte da lista dos serviços prestados*/
+    list-style: none;/*desabilitados os demarcadores da lista dos serviços prestados*/
+}
+/*Formatação da 'Tabela' do arquivo servicos_prestados*/
+table#listPrice {/*cria uma borda externa em volta da tabela*/
+    border: 1px solid #606060;/*borda da largura de 1 pixel sólida na cor cinza*/
+    border-spacing: 0px;/*Retira o espaço entre a borda externa e a borda de cada elemento*/
+    margin-left: auto;/*centra margem à esquerda*/
+    margin-right: auto;/*centra margem à direita*/
+    background-color: lightgray;/*cor do plano de fundo na cor branca*/
+}
+table#listPrice td {/*cria uma borda interna em volta de cada elemento da tabela */
+    border: 1px solid #606060;/*borda da largura de 1 pixel sólida na cor cinza*/
+    padding: 10px;/*controla o espaço entre o conteúdo e sua borda acima, esquerda, abaixo, direita*/
+    text-align: center;/*alinhamento de texto centralizado dentro de cada célula*/
+    vertical-align: middle;/*alinhamento de texto vertical médio dentro de cada célula*/
+}
+table#listPrice caption {/*Formatação do Título da Tabela*/
+    color: #888888;/*cor do título da tabela*/
+    font-size: 15pt;/*tamanho das letras do Título da Tabela*/
+    font-weight: bolder;/*Título da Tabela em negrito*/
+}
+h5#values {/*Formatação de 'Valores sujeito a alterações'*/
+    text-align: justify;/*alinhamento do texto justificado*/
+    text-indent: 25px;/*indentação do texto de 25 pixels*/
+}
+footer#rodape {
+    clear: both;
+}
+footer#rodape img#imgrodape {
+    width: 450px;
+    margin-left: 155px;
+    padding: 20px;
+}
+iframe#map {
+    width: 550px;
+    margin-left: 115px;
+    padding: 10px;
+}
+
+
+
+
+
+
+

@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+form {/*contém elementos como campos de texto, caixas de seleção, botões e outros elementos para interação*/
+    width: 500px;/*O 'width' configura a largura do objeto, no caso 500 pixels*/
+    margin: auto;/*Posicionamento acima, esquerda, abaixo, direita. No 'auto' o navegador centraliza a margem esquerda e direita*/
+}
+input, textarea {/*Cria um campo de texto com varias linhas, ideal para textos longos*/
+    font-family: sans-serif;/*Tipo de fonte utilizada sans-serif*/
+    font-weight: normal;/*Título da tabela normal*/
+    font-size: 13pt;/*Tamanho da Fonte*/
+    background-color: rgba(255, 255, 255, 0.8);/*cor de plano de fundo na cor branca*/
+}
+input:hover, textarea:hover {/*Os campos do formulário mudam de cor ao passar o mouse sobre eles*/
+    background-color: #dddddd;/*cor de plano de fundo na cor branca*/
+}
+legend {/*Define um título descritivo para um conjunto de campo a serem preenchidos*/
+    color: black;/*cor das letras*/
+    font-weight: bold;/*título da tabela em negrito*/
+    font-size: 13pt;/*tamanho da fonte*/
+    font-family: sans-serif;/*tipo de fonte utilizada sans-serif*/
+}
+fieldset {/*agrupa elementos de formulários em caixas ou campo relacionados organiza formulários em blocos*/
+    border-color: #cecece;/*define a cor da borda na cor branca*/
+    margin: 20px;/*Posicionamento acima, esquerda, abaixo, direita. No 'auto' o navegador centraliza a margem esquerda e direita*/
+}
+fieldset#sexo {/*agrupa elementos de formulários em caixa de nome Sexo*/
+    width: 150px;/*O 'width' configura a largura do objeto, no caso 150 pixels*/
+}
+/*Vamos colocar uma imagem de fundo em cada 'fieldset' em cada parte do formulário*/
+fieldset#usuario {/*agrupa elementos de formulário em caixa de nome usuário*/
+    background: url("../_bichos/_imagem/icone-contato.png") no-repeat 95% 95%;/*inserção de imagens de fundo transparentes*/
+}
+fieldset#endereco {/*agrupa elementos de formulário em caixa de nome endereço*/
+    background: url("../_bichos/_imagem/icone-endereco.png") no-repeat 95% 95%;/*inserção de imagens de fundo transparentes*/
+}
+fieldset#adocao {/*agrupa elementos de formulário em caixa de nome adoção*/
+    background: url("../_bichos/_imagem/icone-adocao.png") no-repeat 95% 95%;/*inserção de imagens de fundo transparentes*/
+}
+button#enviar {
+    border-color: white;
+    background-color: white;
+}
+button#limpar {
+    border-color: white;
+    background-color: white;
+}
+
+
+
+
+
+

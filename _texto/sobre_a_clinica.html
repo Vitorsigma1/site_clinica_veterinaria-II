@@ -1,0 +1,58 @@
+<!DOCTYPE html><!--mostramos para o navegador que este documento é html-->
+<html lang="pt-br"><!--mostramos ao navegador que a linguagem deste documento é potuguês brasil-->
+    <head><!--Área do cabeçalho para configurações-->
+        <meta charset="UTF-8"/><!--biblioteca com acentuações da lingua portuguesa-->
+        <title>Clínica Veterinária Piculinnus</title><!--Título da página do site-->
+        <link rel="stylesheet" href="../_css/estilo.css"/><!--aqui vamos linkar o arquivo index.html e o arquivo estilo.css-->
+        <link rel="stylesheet" href="../_css/fotos.css"/><!--aqui vamos linkar o arquivo sobre_a_clinica.html e o arquivo fotos.css-->
+    </head>
+    <script>
+        function mudaFoto (foto) {
+            document.getElementById ("black_cat").src=foto;
+        }
+    </script>
+    <body><!--Aqui é o corpo da página do site, tudo o que é digitado aqui aparece na página-->
+        <div id="interface"><!--a 'tag' 'div' divide todas as sessões e todos os blocos do documento-->
+            <header id="cabecalho"><!--representa um grupo de conteúdo introdutório ou conjunto de links de navegação, é um cabeçalho global de páginas-->
+                <img src="../_cabecalho/02-sobre_nos.jpg"/><!--imagem de fundo com o pasto, cerca e cavalo-->
+                <img id="logo" src="../_logo/logoLogo.png"/><!--logo e imagem Clínica Veterinária Piculinnus-->
+                <img id="black_cat" src="../_bichos/gato-preto.png"/><!--imagem do gato preto-->
+                <hgroup><!--com a 'tag' 'hgroup' colocamos a imagem num grupo separado-->
+                    <nav id="menu"><!--Tag utilizada para criar menus ou áreas de navegação, onde temos listas de links usando <ul> e <li> com elementos de âncoras <a>-->
+                        <h1>Menu Principal</h1>
+                            <ul type="disc">
+                                <li onmouseover="mudaFoto('../_bichos/_imagem/logoMedicinaVeterinaria.png')" onmouseout="mudaFoto('../_bichos/gato_preto.png')"><a href="index.html">Home</a></li><!--Quando coloco o mouse sobre o Botão de Menu aparece a imagem Medicina Veterinária e quando tiro o mouse aparece a imagem do gato preto-->
+
+                                <li onmouseover="mudaFoto('../_bichos/_imagem/logoMedicinaVeterinaria.png')" onmouseout="mudaFoto('../_bichos/gato_preto.png')"><a href="sobre_a_clinica.html">Sobre a Clínica</a></li><!--Quando coloco o mouse sobre o Botão de Menu aparece a imagem Medicina Veterinária e quando tiro o mouse aparece a imagem do gato preto-->
+
+                                <li onmouseover="mudaFoto('../_bichos/_imagem/logoMedicinaVeterinaria.png')" onmouseout="mudaFoto('../_bichos/gato_preto.png')"><a href="servicos_prestados.html">Serviços Prestados</a></li><!--Quando coloco o mouse sobre o Botão de Menu aparece a imagem Medicina Veterinária e quando tiro o mouse aparece a imagem do galo-->
+
+                                <li onmouseover="mudaFoto('../_bichos/_imagem/logoMedicinaVeterinaria.png')" onmouseout="mudaFoto('../_bichos/gato_preto.png')"><a href="contato.html">Fale Conosco</a></li><!--Quando coloco o mouse sobre o Botão de Menu aparece a imagem Medicina Veterinária e quando tiro o mouse aparece a imagem do passarinho-->
+                            </ul>
+                    </nav>  
+                </hgroup>
+            </header>
+
+            <h2 style="text-align: center">Sobre a Clínica Veterinária Piculinnus</h2>
+
+            <p>Fundada em 2010, a <span style="text-decoration: underline;">Clínica Veterinária Piculinnus</span> nasceu do amor pelos animais e do desejo de oferecer um atendimento diferenciado e completo para pets de todas as espécies.</p><p>Contamos com uma infraestrutura planejada para proporcionar o melhor em conforto e segurança, incluindo consultórios, centro cirúrgico, laboratório próprio e área de internação.</p>
+
+            <p>Nosso compromisso vai além do atendimento clínico: buscamos construir uma relação de confiança com os tutores e oferecer orientações para uma vida mais saudável e feliz para os animais.</p>
+            
+            <ul id="foto_recepcao">
+                <li id="foto_recept"><span>Sempre atendendo com carinho</span></li>
+            </ul>
+                
+            <p>Acreditamos que cuidar de um pet é também cuidar de quem o ama.</p>
+            
+            <footer id="rodape">
+                <img id="imgrodape" src="../_rodape/rodape.png"/><!--imagem do rodapé com endereço-->            
+            </footer>
+        </div>    
+    </body>
+</html>
+
+
+
+
+

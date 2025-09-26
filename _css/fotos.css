@@ -1,0 +1,154 @@
+@charset "UTF-8";
+/*Temos um conjunto de formatação das imagens da cobra e do ramister*/
+ul#cobra_ramister {/*formatação de todos os elementos da lista desordenada cobra ramister*/
+    width: 690px;/*o 'width' configura a largura de um objeto*/
+    margin: 0 auto;/*'margin' é o posicionamento acima, esquerda, abaixo, direita, nesta ordem, já em auto o navegador centraliza entre a margem direita e esquerda*/
+    padding: 5px;/*o padding controla o espaço entre o conteúdo e sua borda, acima, esquerda, abaixo, direita*/
+    overflow: hidden;/*o 'overflow: hidden' quando qualquer parte do conteúdo que se estenda além do tamanho definido é cortado e fica invisível*/
+    list-style: none;/*o 'list-style: none' remove os marcadores ou a numeração de uma lista*/
+}
+ul#cobra_ramister li {/*formatação de todos os elementos da lista cobra ramister*/
+    float: left;/*posiciona o elemento à direita ou à esquerda de seu container permitindo que outros elementos como um texto circule ao seu redor*/
+    width: 300px;/*o 'width' configura a largura de um objeto*/
+    height: 300px;/*o 'heigth' configura a altura de um objeto*/
+    margin: 15px;/*'margin' é o posicionamento acima, esquerda, abaixo, direita, nesta ordem, já em auto o navegador centraliza entre a margem direita e esquerda*/
+    border: 5px solid white;/*define a borda de todos os lados de um elemento ou usando suas propriedades separadas*/
+    background-color: #ffffff;/*define a cor do plano de fundo de um elemento, página inteira, parágrafos, botões ou outra 'tag'*/
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);/*é uma propriedade que permite adicionar um efeito de sombra a um elemento cria sensação de volume e profundidade*/
+    transition: all 1s ease-in;/*o 'transition' permite alteração na mudança de propriedade de um elemento de forma suave e gradual ao longo do tempo*/
+}
+ul#cobra_ramister li#foto_cobra {/*formatação da imagem da cobra que é um elemento da lista*/
+    background: url('../_bichos/cobra.jpg') no-repeat;/*imagem da cobra como plano de fundo sem se repetir*/
+    background-position: 50% 50%;/*define que a imagem do plano de fundo de um elemento deve ser centralizada
+    na horizontal e na vertical posicionando o centro da imagem com o centro do elemento*/
+    background-size: 400px 400px;/*define o tamanho de uma imagem de fundo controlando suas dimensões para preencher o elemento*/
+    background-color: #ffffff;/*define a cor do plano de fundo de um elemento, página inteira, parágrafos, botões ou outra 'tag'*/
+}
+ul#cobra_ramister li#foto_ramister {/*formatação da imagem do ramister que é um elemento da lista*/
+    background: url('../_bichos/ramister.jpg') no-repeat;/*imagem do ramister como plano de fundo sem se repetir*/
+    background-position: 50% 50%;/*define que a imagem do plano de fundo de um elemento deve ser centralizada na horizontal e na vertical posicionando o centro da imagem com o centro do elemento*/
+    background-size: 400px 400px;/*define o tamanho de uma imagem de fundo controlando suas dimensões para preencher o elemento*/
+    background-color: #ffffff;/*define a cor do plano de fundo de um elemento, página inteira, parágrafos, botões ou outra 'tag'*/
+}
+ul#cobra_ramister li span {/*formatação das legendas do span da lista*/
+    opacity: 0;/*legendas em 'zero' tornam-se invisiveis e legendas em 'um' tornam-se visiveis*/
+    color: #ffffff;/*cor da legenda branco*/
+    text-shadow: 1px 1px 1px #000000;/*efeito, tamanho e cor de sombreamento do texto da legenda*/
+    background-color: rgba(0, 0, 0, 0.3);/*define a cor do plano de fundo de um elemento, página inteira, parágrafos, botões ou outra 'tag'*/
+    font-size: 15pt;/*define o tamanho da fonte*/
+    line-height: 600px;/*define a altura da caixa que o texto ocupa, incluindo o próprio texto e o espaço acima e abaixo dele*/
+    padding: 5px;/*o padding controla o espaço entre o conteúdo e sua borda acima, esquerda, abaixo, direita*/
+}
+ul#cobra_ramister li:hover span {/*formatação das legendas com efeito ao passar o mouse*/
+    opacity: 1;/*legendas em 'zero' tornam-se invisiveis e legendas em 'um' tornam-se visiveis*/
+}
+ul#cobra_ramister li#foto_cobra:hover {/*formatação da imagem da cobra com efeito ao passar o mouse*/
+    background-position: 0px 0px;/*define que uma imagem de fundo será posicionada no canto superior esquerdo do elemento*/
+    background-size: 300px 300px;/*define a posição vertical e horizontal de uma imagem de fundo dentro de seu container usando valores em pixels*/
+}
+ul#cobra_ramister li#foto_ramister:hover {/*formatação da imagem do ramister com efeito ao passar o mouse*/
+    background-position: 0px 0px;/*define que uma imagem de fundo será posicionada no canto superior esquerdo do elemento*/
+    background-size: 300px 300px;/*define a posição vertical e horizontal de uma imagem de fundo dentro de seu container usando valores em pixels*/
+}
+
+ul#cobra_ramister li:hover {/*formatação das imagens da cobra e do ramister com um efeito ao passar o mouse*/
+    transform: scale (1.5);/*é uma função usada para alterar o tamanho de um elemento aumentando ou diminuindo bidimensionalmente em relação ao seu tamanho original*/
+}
+/*Temos um conjunto de formatação da imagem recepcionados*/
+ul#foto_recepcao {/*formatação da imagem recepcionados.png*/
+    width: 280px;/*o 'width' configura a largura de um objeto*/
+    margin: 0 auto;/*'margin' é o posicionamento acima, esquerda, abaixo, direita, nesta ordem, já em auto o navegador centraliza entre a margem direita e esquerda*/
+    padding: 50px;/*o padding controla o espaço entre o conteúdo e sua borda acima, esquerda, abaixo, direita*/
+    overflow: hidden;/*o 'overflow: hidden' quando qualquer parte do conteúdo que se estenda além do tamanho definido é cortado, fica invisivel*/
+    list-style: none;/*o 'list-style: none' remove os marcadores ou a numeração de uma lista*/
+}
+ul#foto_recepcao li {/*formatação de todos os elementos da lista recepcionados*/
+    float: left;/*posiciona o elemento à esquerda ou à direita de seu container permitindo que outros elementos como um texto circule ao seu redor*/
+    width: 200px;/*o 'width' configura a largura de um objeto*/
+    height: 200px;/*o 'height configura a altura de um objeto*/
+    margin: 10px;/*'margin' é o posicionamento acima, esquerda, abaixo, direita, nesta ordem, já em auto o navegador centraliza entre a margem direita e esquerda*/
+    border: 5px solid white;/*define a borda de todos os lados de um elemento ou usando suas propriedades separadas*/
+    background-color: #ffffff;/*define a cor do plano de fundo de um elemento, página inteira, parágrafos, botões ou outras 'tag'*/
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);/*é uma propriedade que permite adicionar um efeito de sombra a um elemento cria a sensação de volume e profundidade*/
+    transition: all 1s ease-in;/*o 'transition' permite alteração na mudança de propriedade de um elemento de forma suave e gradual ao longo do tempo*/
+}
+ul#foto_recepcao li#foto_recept {/*formatação da imagem recepcionados que é um elemento da lista*/
+    background: url('../_bichos/recepcionados.png') no-repeat;/*a imagem recepcionados como plano de fundo sem se repetir*/
+    background-position: 50% 50%;/*define que a imagem do plano de fundo de um elemento deve ser centralizada na horizontal e na vertical posicionando o centro da imagem com o centro do elemento*/
+    background-size: 400px 400px;/*define o tamanho de uma imagem de fundo controlando suas dimensões para preencher o elemento*/
+    background-color: #ffffff;/*define a cor de um plano de fundo de um elemento, página inteira, parágrafos, botões ou outras 'tag'*/
+}
+ul#foto_recepcao li span {/*formatação da legenda do span da lista*/
+    opacity: 0;/*legendas em 'zero' tornam-se invisiveis e legendas em 'um' tornam-se visiveis*/
+    color: #ffffff;/*cor da legenda branco*/
+    text-shadow: 1px 1px 1px #000000;/*efeito, tamanho e cor de sombreamento do texto da legenda*/
+    background-color: rgba(0, 0, 0, 0.3);/*define a cor do plano de fundo de um elemento, página intera, parágrafos, botões ou outras 'tag'*/
+    font-size: 9pt;/*define o tamanho da fonte*/
+    line-height: 370px;/*define o tamanho da caixa que o texto ocupa, incluindo o próprio texto e o espaço acima e abaixo dele*/
+    padding: 5px;/*o padding controla o espaço entre o conteúdo e sua borda acima, esquerda, abaixo, direita*/
+
+}
+ul#foto_recepcao li:hover span {/*formatação da legenda com efeito ao passar o mouse*/
+    opacity: 1;/*legendas em 'zero' tornam-se invisiveis e legendas em 'um' tornam-se visiveis*/
+}
+
+ul#foto_recepcao li#foto_recept:hover {/*formatação da imagem recepcionados com efeito ao passar o mouse*/
+    background-position: 0px 0px;/*define que uma imagem de fundo será posicionada no canto superior esquerdo do elemento*/
+    background-size: 200px 200px;/*define o tamanho de uma imagem de fundo controlando suas dimensões para preencher o elemento*/
+}
+ul#foto_recepcao li:hover {/*formatação da imagem recepcionados com efeito ao passar o mouse*/
+    transform: scale(1.5);/*é uma função usada para alterar o tamanho de um elemento aumentando ou diminuindo bidimensionalmente em relação ao seu tamanho original*/
+}
+/*Temos um conjunto de formatação da imagem veterinario_carinho_pet*/
+ul#vetcarinho {/*formatação da imagem veterinario_carinho_pet.png */
+    width: 280px;/*o 'width' configura a largura de um objeto*/
+    margin: 0 auto;/*'margin' é o posicionamento acima, esquerda, abaixo, direita, nesta ordem, já em auto o navegador centraliza entre a margem direita e esquerda*/
+    padding: 50px;/*o padding controla o espaço entre o conteúdo e sua borda acima, esquerda, abaixo, direita*/
+    overflow: hidden;/*o 'overflow: hidden' quando qualquer parte do conteúdo que se estenda além do tamanho definido é cortado, fica invisivel*/
+    list-style: none;/*o 'list-style: none' remove os marcadores ou a numeração de uma lista*/
+}
+ul#vetcarinho li {/*formatação de todos os elementos da lista veterinario_carinho_pet*/
+    float: left;/*posiciona o elemento à esquerda ou à direita de seu container permitindo que outros elementos como um texto circule ao seu redor*/
+    width: 200px;/*o 'width' configura a largura de um objeto*/
+    height: 200px;/*o 'height configura a altura de um objeto*/
+    margin: 10px;/*'margin' é o posicionamento acima, esquerda, abaixo, direita, nesta ordem, já em auto o navegador centraliza entre a margem direita e esquerda*/
+    border: 5px solid white;/*define a borda de todos os lados de um elemento ou usando suas propriedades separadas*/
+    background-color: #ffffff;/*define a cor do plano de fundo de um elemento, página inteira, parágrafos, botões ou outras 'tag'*/
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);/*é uma propriedade que permite adicionar um efeito de sombra a um elemento cria a sensação de volume e profundidade*/
+    transition: all 1s ease-in;/*o 'transition' permite alteração na mudança de propriedade de um elemento de forma suave e gradual ao longo do tempo*/
+}
+ul#vetcarinho li#carinho {/*formatação da imagem veterinario_carinho_pet que é um elemento da lista*/
+    background: url('../_bichos/veterinario_carinho_pet.png') no-repeat;/*a imagem veterinario_carinho_pet como plano de fundo sem se repetir*/
+    background-position: 50% 50%;/*define que a imagem do plano de fundo de um elemento deve ser centralizada na horizontal e na vertical posicionando o centro da imagem com o centro do elemento*/
+    background-size: 400px 400px;/*define o tamanho de uma imagem de fundo controlando suas dimensões para preencher o elemento*/
+    background-color: #ffffff;/*define a cor de um plano de fundo de um elemento, página inteira, parágrafos, botões ou outras 'tag'*/
+}
+ul#vetcarinho li span {/*formatação da legenda do span da lista*/
+    opacity: 0;/*legendas em 'zero' tornam-se invisiveis e legendas em 'um' tornam-se visiveis*/
+    color: #ffffff;/*cor da legenda branco*/
+    text-shadow: 1px 1px 1px #000000;/*efeito, tamanho e cor de sombreamento do texto da legenda*/
+    background-color: rgba(0, 0, 0, 0.3);/*define a cor do plano de fundo de um elemento, página intera, parágrafos, botões ou outras 'tag'*/
+    font-size: 9pt;/*define o tamanho da fonte*/
+    line-height: 370px;/*define o tamanho da caixa que o texto ocupa, incluindo o próprio texto e o espaço acima e abaixo dele*/
+    padding: 5px;/*o padding controla o espaço entre o conteúdo e sua borda acima, esquerda, abaixo, direita*/
+}
+ul#vetcarinho li:hover span {/*formatação da legenda com efeito ao passar o mouse*/
+    opacity: 1;/*legendas em 'zero' tornam-se invisiveis e legendas em 'um' tornam-se visiveis*/
+}
+ul#vetcarinho li#carinho:hover {/*formatação da imagem veterinario_carinho_pet com efeito ao passar o mouse*/
+    background-position: 0px 0px;/*define que uma imagem de fundo será posicionada no canto superior esquerdo do elemento*/
+    background-size: 200px 200px;/*define o tamanho de uma imagem de fundo controlando suas dimensões para preencher o elemento*/
+}
+ul#vetcarinho li:hover {/*formatação da imagem veterinario_carinho_pet com efeito ao passar o mouse*/
+    transform: scale(1.5);/*é uma função usada para alterar o tamanho de um elemento aumentando ou diminuindo bidimensionalmente em relação ao seu tamanho original*/
+}
+
+
+
+
+
+
+
+
+
+
